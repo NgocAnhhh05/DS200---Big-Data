@@ -1,0 +1,15 @@
+Ass 05 Results: 
+Occupation: Designer | Avg ratiing: 4.0 | Total rating: 13
+Occupation: Accountant | Avg ratiing: 3.58 | Total rating: 6
+Occupation: Student | Avg ratiing: 4.0 | Total rating: 8
+Occupation: Journalist | Avg ratiing: 3.85 | Total rating: 17
+Occupation: Artist | Avg ratiing: 3.73 | Total rating: 11
+Occupation: Lawyer | Avg ratiing: 3.65 | Total rating: 17
+Occupation: Nurse | Avg ratiing: 3.86 | Total rating: 11
+Occupation: Programmer | Avg ratiing: 4.25 | Total rating: 10
+Occupation: Salesperson | Avg ratiing: 3.65 | Total rating: 17
+Occupation: Doctor | Avg ratiing: 3.69 | Total rating: 21
+Occupation: Consultant | Avg ratiing: 3.86 | Total rating: 14
+Occupation: Engineer | Avg ratiing: 3.56 | Total rating: 18
+Occupation: Manager | Avg ratiing: 3.47 | Total rating: 16
+Occupation: Teacher | Avg ratiing: 3.7 | Total rating: 5

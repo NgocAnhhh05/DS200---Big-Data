@@ -1,0 +1,15 @@
+Ass02 results: 
+
+--------------------------------------------------
+Genre: Sci-Fi - Avg rating: 3.73
+Genre: Horror - Avg rating: 4.0
+Genre: Family - Avg rating: 3.67
+Genre: Thriller - Avg rating: 3.7
+Genre: Action - Avg rating: 3.71
+Genre: Adventure - Avg rating: 3.63
+Genre: Drama - Avg rating: 3.76
+Genre: Film-Noir - Avg rating: 4.36
+Genre: Biography - Avg rating: 3.56
+Genre: Mystery - Avg rating: 4.0
+Genre: Fantasy - Avg rating: 3.86
+Genre: Crime - Avg rating: 3.81

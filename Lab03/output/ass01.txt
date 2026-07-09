@@ -1,0 +1,5 @@
+--------------------------------------------------
+
+Movie with the highest avg score is: Sunset Boulevard (1950) - movie id: 1015
+Avg score: 4.36
+Total reviews: 7
