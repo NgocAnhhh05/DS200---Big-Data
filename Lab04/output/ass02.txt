@@ -1,0 +1,3 @@
+Tổng số lượng đơn hàng ghi nhận: 99,441 đơn hàng
+Tổng số lượng khách hàng duy nhất: 99,441 khách hàng
+Tổng số lượng người bán duy nhất: 3,095 người bán
